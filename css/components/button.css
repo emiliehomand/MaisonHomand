@@ -1,0 +1,14 @@
+.btn-gold {
+	background-color: #785f3c;
+	color: white;
+	padding: 16px 36px;
+	border-radius: 2px;
+	font-weight: 600;
+	text-transform: uppercase;
+	letter-spacing: 2px;
+	font-size: 14px;
+}
+
+.btn-gold:hover {
+	background-color: #B8962E;
+}
